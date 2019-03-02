@@ -1,3 +1,8 @@
+3/1/19
+   Elderly homeless pt. with CC of a fall. No LOC, denied head/neck pain
+
+
+
 2/24/19
    Had a Pt. who was thought to have peritoneal bleeding. The RN's who were giving us the debrifeing did not tell us she was pregannt. The cause once she was transferred to Cottage was found to be a ruptured ectopic bleed. All females with abdominal pain will get a pregnancy test which is done by testing the urine or blood. The Pt. was given two units of blood and transported code 3. She went in immediatly for suregery. 
 
