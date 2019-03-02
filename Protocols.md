@@ -9,3 +9,8 @@ EMT's ATTENDING POLICY:
 - EMTS not allowed to AMA
 - Paramedic can take over call at any time
 - If EMT is incompetent the Paramedic needs to fill out an incident report to CES
+
+
+STANDARD OF CARE POLICY:
+
+Define Patient: Anyone who you make an assessment on who demostrates any know or suspected illenss or injury
