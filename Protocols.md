@@ -1,3 +1,4 @@
 - Pt. never left unattended
 - Paramedic performs first assessment always! Once it is determined no interventions are necessary the EMT will make their assessment in the back of the ambulance. 
-- If transfer of care back to EMT an incident report is filled out by Paramedic
+- If transfer of care back to EMT an incident report is filled out by Paramedic unless deteriating
+- EMT resp. to document pt. care via Image Trend EPCR
