@@ -14,3 +14,4 @@ EMT's ATTENDING POLICY:
 STANDARD OF CARE POLICY:
 
 Define Patient: Anyone who you make an assessment on who demostrates any know or suspected illenss or injury
+- All pts. over the age of 65 are placed on a monitor to monitor heart rythm
