@@ -20,4 +20,5 @@ Airborn
    Can travel long distances
    TB, measeles, chickenpox
 
-
+Handwashing:
+   Antimicrobial soap
